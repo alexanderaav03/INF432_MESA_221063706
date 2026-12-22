@@ -1,0 +1,32 @@
+services:
+  db:
+    image: mariadb:11.4
+    container_name: erp_mariadb
+    environment:
+      MARIADB_ROOT_PASSWORD: root123
+      MARIADB_DATABASE: dolibarr
+      MARIADB_USER: dolibarr
+      MARIADB_PASSWORD: dolibarr123
+    ports:
+      - "3307:3306"
+    volumes:
+      - erp_db:/var/lib/mysql
+
+  web:
+    image: dolibarr/dolibarr:latest
+    container_name: erp_dolibarr
+    depends_on: [db]
+    environment:
+      DOLI_DB_HOST: db
+      DOLI_DB_NAME: dolibarr
+      DOLI_DB_USER: dolibarr
+      DOLI_DB_PASSWORD: dolibarr123
+      DOLI_ADMIN_LOGIN: admin
+      DOLI_ADMIN_PASSWORD: admin123
+      DOLI_INSTALL_AUTO: 1
+      PHP_INI_DATE_TIMEZONE: America/La_Paz
+    ports:
+      - "8080:80"
+
+volumes:
+  erp_db:

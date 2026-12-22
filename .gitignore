@@ -1,0 +1,9 @@
+# Seria los entornos de Python y temporales
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+# Las Credenciales (nunca se suben)
+.env
+# Los archivos temporales de Power BI y Office
+*.pbix.bak
+~$*
