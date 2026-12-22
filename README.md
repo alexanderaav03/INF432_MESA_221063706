@@ -1,8 +1,8 @@
 # INF432_MESA_221063706
-Examen de Mesa 
-INF432 Sistemas para el Soporte a la Toma de Decisiones
-Estudiante: Alexander Acarapi Villarroel 
-Registro: 221063706
+Examen de Mesa  · 
+INF432 Sistemas para el Soporte a la Toma de Decisiones · 
+Estudiante: Alexander Acarapi Villarroel  · 
+Registro: 221063706 · 
 
 ## Ficha personal
 | Elemento | Valor |
