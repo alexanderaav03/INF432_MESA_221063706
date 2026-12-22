@@ -1,0 +1,10 @@
+pandas
+numpy
+matplotlib
+pyodbc
+sqlalchemy
+prophet
+pmdarima
+statsmodels
+scikit-learn
+ipykernel
