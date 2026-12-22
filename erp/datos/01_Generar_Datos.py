@@ -24,11 +24,12 @@ def insertar(tabla, fila):
     cur.execute(sql, list(datos.values()))
     return cur.lastrowid
 
-# --- evitar generar dos veces
+# --- evita generar dos veces
 cur.execute("SELECT COUNT(*) FROM llx_product WHERE ref LIKE 'CAL-%'")
 if cur.fetchone()[0] > 0:
     raise SystemExit("Los datos ya fueron generados. No se ejecuta de nuevo.")
 
+ 
 ahora = datetime.now()
 cur.execute("SELECT rowid FROM llx_c_country WHERE code='BO'")
 pais_bo = cur.fetchone()[0]
