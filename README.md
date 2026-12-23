@@ -7,7 +7,7 @@ Docente: Ing. Oscar Abuawad
 **Rubro:** Distribuidora de Calzado Bala (Santa Cruz, Bolivia), venta al por mayor en bolivianos (BOB).
 
 ## 🎥 Video demostrativo
-**Enlace:** `PEGAR AQUÍ EL ENLACE (YouTube no listado o Google Drive)`
+**Enlace:** `https://youtu.be/UhlSNDDCtJE`
 
 ## Ficha personal (R = 221063706)
 | Elemento | Cálculo | Valor |
